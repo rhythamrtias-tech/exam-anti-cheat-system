@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exam Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Exam in Progress</h2>
+
+    <p><b>Time Left:</b> <span id="timer">05:00</span></p>
+    <p><b>Warnings:</b> <span id="warnings">0</span>/3</p>
+
+    <hr>
+
+    <!-- QUESTION 1 -->
+    <p><b>1. Java is a ___ language.</b></p>
+    <input type="radio" name="q1" value="a"> Markup<br>
+    <input type="radio" name="q1" value="b"> Programming<br>
+    <input type="radio" name="q1" value="c"> Styling<br>
+
+    <hr>
+
+    <!-- QUESTION 2 -->
+    <p><b>2. Which keyword is used to inherit a class in Java?</b></p>
+    <input type="radio" name="q2" value="a"> implement<br>
+    <input type="radio" name="q2" value="b"> extends<br>
+    <input type="radio" name="q2" value="c"> inherits<br>
+
+    <hr>
+
+    <!-- QUESTION 3 -->
+    <p><b>3. HTML stands for?</b></p>
+    <input type="radio" name="q3" value="a"> HyperText Markup Language<br>
+    <input type="radio" name="q3" value="b"> HighText Machine Language<br>
+    <input type="radio" name="q3" value="c"> Hyper Tool Markup Language<br>
+
+    <hr>
+
+    <!-- QUESTION 4 -->
+    <p><b>4. Which symbol is used for comments in JavaScript?</b></p>
+    <input type="radio" name="q4" value="a"> <!-- --><br>
+    <input type="radio" name="q4" value="b"> // <br>
+    <input type="radio" name="q4" value="c"> ** <br>
+
+    <hr>
+
+    <!-- QUESTION 5 -->
+    <p><b>5. Which company developed Java?</b></p>
+    <input type="radio" name="q5" value="a"> Microsoft<br>
+    <input type="radio" name="q5" value="b"> Sun Microsystems<br>
+    <input type="radio" name="q5" value="c"> Google<br>
+
+    <hr>
+
+    <p><b>Violation Log:</b></p>
+    <ul id="log"></ul>
+
+    <p><b>Your Score:</b> <span id="score">0</span></p>
+
+    <button onclick="submitExam()">Submit Exam</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
